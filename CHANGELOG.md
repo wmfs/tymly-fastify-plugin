@@ -1,3 +1,21 @@
+## [1.142.0](https://github.com/wmfs/tymly-fastify-plugin/compare/v1.141.0...v1.142.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#689](https://github.com/wmfs/tymly-fastify-plugin/issues/689)) ([80b8c7b](https://github.com/wmfs/tymly-fastify-plugin/commit/80b8c7b130c3e0d81957f549fd4a70fd82d50e37))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#682](https://github.com/wmfs/tymly-fastify-plugin/issues/682)) ([c32d659](https://github.com/wmfs/tymly-fastify-plugin/commit/c32d6596f313d269419f32239c03304ab0da4fcf))
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#690](https://github.com/wmfs/tymly-fastify-plugin/issues/690)) ([d4f83f2](https://github.com/wmfs/tymly-fastify-plugin/commit/d4f83f22d06382ac97259a3892dccac3d2ec710e))
+* **deps-dev:** update dependency @wmfs/tymly-rest-client-plugin to v1.44.0 ([#687](https://github.com/wmfs/tymly-fastify-plugin/issues/687)) ([8007218](https://github.com/wmfs/tymly-fastify-plugin/commit/8007218e4d4b053f0380166f49a19112002e2830))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#685](https://github.com/wmfs/tymly-fastify-plugin/issues/685)) ([16d5ab6](https://github.com/wmfs/tymly-fastify-plugin/commit/16d5ab6bdd7fc71a920110a8651efc617a924653))
+* **deps-dev:** update dependency semantic-release to v26 ([#686](https://github.com/wmfs/tymly-fastify-plugin/issues/686)) ([42edde3](https://github.com/wmfs/tymly-fastify-plugin/commit/42edde32ab75c7a08d666279367fd8540c4b3a41))
+* **deps-dev:** update devdependencies (non-major) ([#688](https://github.com/wmfs/tymly-fastify-plugin/issues/688)) ([5b72939](https://github.com/wmfs/tymly-fastify-plugin/commit/5b72939206132825c5edc01a62627b4ffcba7664))
+* **deps:** update dependencies (non-major) ([#691](https://github.com/wmfs/tymly-fastify-plugin/issues/691)) ([a75727d](https://github.com/wmfs/tymly-fastify-plugin/commit/a75727da182c98db4ed975f5da33cae275d60276))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([92ff193](https://github.com/wmfs/tymly-fastify-plugin/commit/92ff193395b93068c3a6b0c4601db2b3c905d312))
+* use wmfs/tymly-ci@1 [sc-34622] ([#679](https://github.com/wmfs/tymly-fastify-plugin/issues/679)) ([7e4a30d](https://github.com/wmfs/tymly-fastify-plugin/commit/7e4a30de28a964c487622a45088477a4439c49f4))
+
 ## [1.141.0](https://github.com/wmfs/tymly-fastify-plugin/compare/v1.140.0...v1.141.0) (2026-11-23)
 
 ### Build system dependencies :hammer:
