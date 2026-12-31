@@ -19,7 +19,7 @@
   },
   "main": "./lib/index.js",
   "dependencies": {
-    "axios": "1.22.0",
+    "axios": "1.23.0",
     "@hapi/boom": "10.0.1",
     "cpr": "3.0.1",
     "debug": "4.4.3",
@@ -27,7 +27,7 @@
     "fastify": "5.12.10",
     "@fastify/cors": "11.4.3",
     "@fastify/helmet": "13.2.1",
-    "@fastify/jwt": "10.2.9",
+    "@fastify/jwt": "10.2.10",
     "@fastify/multipart": "10.1.10",
     "@fastify/static": "10.1.12",
     "jsonwebtoken": "9.0.3",
